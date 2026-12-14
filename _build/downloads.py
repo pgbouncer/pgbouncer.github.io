@@ -6,7 +6,9 @@ import re
 import glob
 import sys
 
-from distutils.version import StrictVersion
+
+def version_key(ver):
+    return tuple(int(x) for x in ver.split('.'))
 
 date_map = {}
 for m in re.finditer(r'^[*][*]([-0-9]+) *- *\w+ *([0-9.]+) *-', open('changelog.md', 'r').read(), re.M):
@@ -23,7 +25,7 @@ for fn in glob.glob('downloads/files/*/*'):
 
 data = {"series": []}
 lastserie = ''
-for ver in sorted(vermap.keys(), key=StrictVersion, reverse=True):
+for ver in sorted(vermap.keys(), key=version_key, reverse=True):
     fn = vermap[ver]
     basever = '%s.%s' % tuple(ver.split('.')[:2])
     basename = parts[-1]
