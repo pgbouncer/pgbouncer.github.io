@@ -3,6 +3,14 @@
     [
       {
         "basever": "1.26",
+        "date": "2026-12-15",
+        "tgz_basename": "pgbouncer-1.26.2.tar.gz",
+        "tgz_file": "files/1.26.2/pgbouncer-1.26.2.tar.gz",
+        "tgz_size": 902960,
+        "version": "1.26.2"
+      },
+      {
+        "basever": "1.26",
         "date": "2026-10-14",
         "tgz_basename": "pgbouncer-1.26.1.tar.gz",
         "tgz_file": "files/1.26.1/pgbouncer-1.26.1.tar.gz",
